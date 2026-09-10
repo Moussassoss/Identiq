@@ -5,6 +5,8 @@ from app.services.process_event import router as process_router
 from app.services.send_event import router as send_router
 from app.services.gallery import router as gallery_router
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Identiq AI Service")
 
 app.add_middleware(
